@@ -1,0 +1,4 @@
+interface:
+  display_name: "NHI Medical Login"
+  short_description: "Troubleshoot Taiwan NHI medical staff login workflows."
+  default_prompt: "Use $nhi-medical-login to diagnose a Taiwan NHI medical staff login or certificate setup issue."
